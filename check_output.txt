@@ -1,0 +1,24 @@
+$ ./prove > cover.csv
+184 representatives. 287297959 calls. 154767965 inductive cuts. No unresolved node.
+
+$ ./replay < cover.csv > replay.csv
+Independent modular cover: 302639867 calls, no unresolved node.
+
+$ python3 -I -B submission/controls.py ./replay
+unmatched frequencies and exact nonzero weighted coefficients [(0, 4), (0, 7), (0, 7), (0, 9), (6, 11), (6, 13)]
+unmatched frequencies and exact nonzero weighted coefficients [(0, 0), (0, 0), (0, 0), (0, 0), (0, 0), (0, 0)]
+rejected omission
+rejected duplicate representative
+rejected invalid edge labels
+
+$ cd submission
+$ python3 -I -B six.py
+noncongruent: 720 permutations excluded, 8 lengths, 190 nonzero determinant terms
+reject 1 congruent
+reject 2 distance multiset
+reject 3 coordinate
+reject 4 separation
+reject 5 congruent
+reject 6 distance multiset
+reject 7 distance multiset
+reject 8 formal spectrum
